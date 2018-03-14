@@ -1,27 +1,30 @@
 # Node Graph
 
-You can spawn any node within the node graph by holding the corresponding key and left-clicking anywhere in the node graph.
+You can spawn any node within the node graph by pressing and holding the corresponding key and left-clicking anywhere in the node graph window.
 
-## Generators  
-Constant: 1  
-Fade: 2  
-Coil: 3  
-Random Node: 4
+| Generator Nodes | Command       |
+| ---------- | :---------:        |
+| Coil       | **3 + Left-Click** |
+| Constant   | **1 + Left-Click** |
+| Fade       | **2 + Left-Click** |
+| Random     | **4 + Left-Click** |  
 
-## Transformations
-Power: E  
-Rotate: R  
-Scale: Q  
-Swizzle: W  
-Translate: T  
-Negate: N  
-Normalize: B  
+| Transformation Nodes | Command  |
+| ---------- | :---------------:  |
+| Negate     | **N + Left-Click** |
+| Normalize  | **B + Left-Click** |
+| Power      | **E + Left-Click** |
+| Rotate     | **R + Left-Click** |
+| Scale      | **Q + Left-Click** |
+| Swizzle    | **W + Left-Click** |
+| Translate  | **T + Left-Click** |  
 
-## Compositions
-Interpolate: L  
-Select (node): S  
-Add: A  
-Divide: D  
-Multiply: M  
-Subtract: F  
-Cross: G  
+| Composition Nodes | Command |
+| ------------ | :----------: |
+| Add Node     | **A + Left-Click** |
+| Cross        | **G + Left-Click** |
+| Divide       | **D + Left-Click** |
+| Multiply     | **M + Left-Click** |
+| Select       | **S + Left-Click** |
+| Subtract     | **F + Left-Click** |
+

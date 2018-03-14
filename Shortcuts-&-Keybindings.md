@@ -21,7 +21,7 @@ You can spawn any node within the node graph by pressing and holding the corresp
 
 | Composition Nodes | Command |
 | ------------ | :----------: |
-| Add Node     | **A + Left-Click** |
+| Add          | **A + Left-Click** |
 | Cross        | **G + Left-Click** |
 | Divide       | **D + Left-Click** |
 | Multiply     | **M + Left-Click** |

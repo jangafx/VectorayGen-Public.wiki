@@ -22,7 +22,7 @@ This node simulates the magnetic field induced by a current going through a wire
  - **Radius**: The size of the ring, half the diameter. 
  - **Strength**: A scaling factor effecting the relative size of the vectors. 
 
-***NOTE***: Due to the physical nature of the calculations for this node, the arrows themselves might grow *very* large near the ring defining the coil itself. This is not a bug. This might be avoided by moving the origin of the ring slightly. 
+***NOTE***: Due to the physical nature of the calculations for this node, the arrows themselves might look *very* large near the ring defining the coil itself. This is not a bug. This might be avoided by moving the origin of the ring slightly. 
 
 ## Constant
 ## Fade

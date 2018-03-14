@@ -7,7 +7,7 @@ Constant: 1
 Fade: 2  
 Coil: 3  
 Random Node: 4
-***
+
 ## Transformations
 Power: E  
 Rotate: R  
@@ -16,7 +16,7 @@ Swizzle: W
 Translate: T  
 Negate: N  
 Normalize: B  
-***
+
 ## Compositions
 Interpolate: L  
 Select (node): S  

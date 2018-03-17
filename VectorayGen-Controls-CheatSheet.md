@@ -23,6 +23,8 @@ An example vector field graph in the Node Graph Window.
 | Pan Node Graph Camera | **Middle Mouse Button and drag -OR- Shift + Left-Click and drag** | IMG |
 | Zoom In/Out Node Graph Camera | **Scroll Wheel Up/Down** | IMG |
 | Move A Node | **Left-Click on Node and drag. All selected nodes will move.** | IMG |
+| Preview A Node/Graph In 3d Preview Window | **Double Left-Click The Node. You will then see that the previewed node has a light blue outline around it, signifying that it is the node being shown in the viewport. This previewed node is also what will be exported when you choose to export nodes.** | IMG |
+| Edit A Nodes Properties | **When Using Left-Click to select a node you can see the editable properties of the node in the 'Node Info' Tab. ** | IMG |
 
 ## Spawning Nodes
 

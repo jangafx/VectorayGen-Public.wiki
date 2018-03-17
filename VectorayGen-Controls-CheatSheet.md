@@ -16,12 +16,12 @@ An example vector field graph in the Node Graph Window.
 | Delete A Node Connection | **Left-Click Connection then press the DELETE Key or Right-Click the Connection and select 'Delete' from the Menu** | IMG |
 | Delete A Node | **Select Nodes Then Press DELETE Key or Right-Click the Node and select 'Delete' from the Menu** | ![](https://thumbs.gfycat.com/ScentedAptIvorybilledwoodpecker-size_restricted.gif) |
 | Select A Node | **Left-Click** | IMG |
-| Add A Node To Your Selection | Ctrl + Left-Click | IMG |
+| Add A Node To Your Selection | **Ctrl + Left-Click** | IMG |
 | Box Selection | **Left-Click in blank space and drag the selection box over the nodes you want to select** | IMG |
 | Add To Box Selection | **Ctrl + Left-Click in blank space and drag the selection box over the nodes you want to select** | IMG |
 | Pan Node Graph Camera | **Middle Mouse Button and drag -OR- Shift + Left-Click and drag** | IMG |
 | Zoom In/Out Node Graph Camera | **Scroll Wheel Up/Down** | IMG |
-| Move A Node | **Left-Click on Node and drag** | IMG |
+| Move A Node | **Left-Click on Node and drag. All selected nodes will move.** | IMG |
 
 ## Spawning Nodes
 

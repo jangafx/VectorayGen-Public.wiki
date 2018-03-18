@@ -6,7 +6,7 @@
      * File Menu
      * [Controls Cheatsheet](https://github.com/jangafx/VectorayGen-Public/wiki/VectorayGen-Controls-CheatSheet)
 2. [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types)
-     * [Generators](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-View-Tab-(3D-Viewport))
+     * [Generators](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#generator-nodes)
      * [Transformations](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#transformation-nodes)
      * [Compositions](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#composition-nodes)
 

@@ -24,7 +24,7 @@ An example vector field graph in the Node Graph Window.
 | Zoom In/Out Node Graph Camera | **Scroll Wheel Up/Down** | ![](https://thumbs.gfycat.com/ComplexWeeAxolotl-size_restricted.gif) |
 | Move A Node | **Left-Click on Node and drag. All selected nodes will move.** | ![](https://thumbs.gfycat.com/FickleTenderBergerpicard-size_restricted.gif) |
 | Preview A Node/Graph In 3d Preview Window | **Double Left-Click The Node. You will then see that the previewed node has a light blue outline around it, signifying that it is the node being shown in the viewport. This previewed node is also what will be exported when you choose to export nodes.** | ![](https://thumbs.gfycat.com/CostlyPotableGoral-size_restricted.gif) |
-| Edit A Nodes Properties | **When Using Left-Click to select a node you can see the editable properties of the node in the 'Node Info' Tab.** | IMG |
+| Edit A Nodes Properties | **When Using Left-Click to select a node you can see the editable properties of the node in the 'Node Info' Tab.** | ![](https://thumbs.gfycat.com/RemoteAlarmedIsopod-size_restricted.gif) |
 
 ## Spawning Nodes
 
@@ -36,27 +36,27 @@ All Key Bindings listed below are Rebindable.
 
 | Generator Nodes | Command       |
 | ---------- | :---------:        |
-| Coil       | **3 + Left-Click** |
-| Constant   | **1 + Left-Click** |
-| Fade       | **2 + Left-Click** |
-| Random     | **4 + Left-Click** |  
+| [Coil](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#coil)       | **3 + Left-Click** |
+| [Constant](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#constant)   | **1 + Left-Click** |
+| [Fade](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#fade)       | **2 + Left-Click** |
+| [Random](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#random)     | **4 + Left-Click** |  
 
 | Transformation Nodes | Command  |
 | ---------- | :---------------:  |
-| Negate     | **N + Left-Click** |
-| Normalize  | **B + Left-Click** |
-| Power      | **E + Left-Click** |
-| Rotate     | **R + Left-Click** |
-| Scale      | **Q + Left-Click** |
-| Swizzle    | **W + Left-Click** |
-| Translate  | **T + Left-Click** |  
+| [Negate](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#negate)     | **N + Left-Click** |
+| [Normalize](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#normalize)  | **B + Left-Click** |
+| [Power](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#power)      | **E + Left-Click** |
+| [Rotate](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#rotate)     | **R + Left-Click** |
+| [Scale](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#scale)      | **Q + Left-Click** |
+| [Swizzle](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#swizzle)    | **W + Left-Click** |
+| [Translate](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#translate)  | **T + Left-Click** |  
 
 | Composition Nodes | Command |
 | ------------ | :----------: |
-| Add          | **A + Left-Click** |
-| Cross        | **G + Left-Click** |
-| Divide       | **D + Left-Click** |
-| Multiply     | **M + Left-Click** |
-| Select       | **S + Left-Click** |
-| Subtract     | **F + Left-Click** |
+| [Add](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#add)          | **A + Left-Click** |
+| [Cross](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#cross)       | **G + Left-Click** |
+| [Divide](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#divide)      | **D + Left-Click** |
+| [Multiply](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#multiply)     | **M + Left-Click** |
+| [Select](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#select)      | **S + Left-Click** |
+| [Subtract](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#subtract)     | **F + Left-Click** |
 

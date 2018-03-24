@@ -1,7 +1,14 @@
 # Node Graph
-All commands below are performed in the Node Graph Window. For instance, to show the Node Menu you need to Right-Click inside of the Node Graph Window for it to appear.
+The Node Graph is an editor which allows you to use [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types) that are linked together to create [Vector Fields](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F).
+
+For instance, if you wanted to make a vector field that pulls particles inward, you could use a fade node with its fade origin set to a point. You then change its strength to be Min: -1 and Max: -.5 to orient all of the vectors towards this point. We call this Point Attraction. 
+
+![Point Attraction Settings](https://i.imgur.com/xAG5bF9.png)
+
+![Point Attraction.](https://thumbs.gfycat.com/CourteousUntidyGazelle-size_restricted.gif)
 
 ## Using The Node Graph 
+All commands below are performed in the Node Graph Window. For instance, to show the Node Menu you need to Right-Click inside of the Node Graph Window for it to appear.
 
 An example vector field graph in the Node Graph Window.
 

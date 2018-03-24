@@ -12,4 +12,26 @@ On startup of the installer, windows may prompt you saying that it protected you
 
 ![Windows False Prompt](https://i.imgur.com/Uj2OQB8.png)
 
+The installer will then ask you what directory you would like to install VectorayGen into. Browse to a folder that folder by clicking Browse. Once you have your desired destination selected, click Next >.
 
+![Destination Location](https://i.imgur.com/fgWOa2Y.png)
+
+If you have installed VectorayGen previously, it may show this prompt after clicking next:
+
+![Folder Exists](https://i.imgur.com/TB0dC1o.png)
+
+Click Yes.
+
+Next you can choose to create a shortcut on your desktop by checking the checkbox. 
+
+![Desktop Shortcut?](https://i.imgur.com/PgRC1Do.png)
+
+Click Next.
+
+Now click "Install".
+
+![Install Software](https://i.imgur.com/tYsnTyB.png)
+
+You can now launch the software! Click Finish.
+
+![Launch Software.](https://i.imgur.com/ekZtmhf.png)

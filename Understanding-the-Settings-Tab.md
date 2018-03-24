@@ -75,10 +75,16 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 **Tiling Mode:** Allows you to choose how the vector field is tiled in 3D space for each axis. These options affect how particles are simulated outside of the vector fields bounding box. _**(These settings are for visualization only and are not exported.)**_
 
-* **Tile X, Y, Z:** 
-
-
+* **Tile X, Y, Z:** Clamp clamps the vectors on the edge of the bounding box into infinity. Mirrored Repeat mirrors the vector field forever in the directions of your choice. Repeat simply repeats the vector field throughout all of space. Unreal Engine 4 is able to simulate repeat for instance.
 
 ## Particle Settings
+
+
 ## Misc Settings
 ## Keybindings
+
+**Rebindable Keybindings:** Keybindings that you can rebind by Left-Clicking on the orange box and pressing any combination of keys you want.
+
+**Non-Rebindable Keybindings:** Keybindings that you cannot edit.
+
+![](https://i.imgur.com/UaGM6tm.png)

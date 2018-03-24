@@ -79,6 +79,21 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 ## Particle Settings
 
+**Color and Size:** Allows you to change the colors and size of the particles.
+
+* **Color Mode:** **Constant** sets a constant color. **Lifetime** sets a start color and end color, then lerps between the two. **Position** colors the particles according to their position in space.
+
+* **Constant Color:** If color mode is set to constant, it uses this color.
+* **Lifetime Start Color:** If color mode is set to lifetime, this is the color it uses at the beginning of a particles life.
+* **Lifetime End Color:** If color mode is set to lifetime, this is the color it uses at the end of a particles life.
+* **Shading Offset:** Determines how bright a particle is. Think of higher values being more emissive. 
+* **Radius:** Determines the radius of the particle. These values are by default very small to prevent massive amounts of overdraw.
+
+***
+
+**Fade and Lifetime:** Allows you to change the way particles fade out and control their lifetimes. 
+
+* **Fade Mode:** **Pop** makes particles pop in and out of existence instantly with no radius change. **Fade** fades particles in at the start of their life and fades particles out at the start of their life. **Lifetime** makes particles pop into existence instantly and lerp to a radius of zero to the end of the life of the particle. 
 
 ## Misc Settings
 ## Keybindings

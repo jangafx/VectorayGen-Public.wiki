@@ -2,7 +2,11 @@ The Settings tab houses most settings in the software from Particle Visualizatio
 
 ## Bounding Box Settings
 ![](https://i.imgur.com/GPZalUE.png)
+
+***
+
 **Thickness:** Controls the thickness of the bounding box lines in the 3D Viewport.
+
 ![](https://i.imgur.com/wkNU3th.png)
 ![](https://thumbs.gfycat.com/ScornfulMediumBlueshark-size_restricted.gif)
 

@@ -32,8 +32,8 @@ The Settings tab houses most settings in the software from Particle Visualizatio
 
 * **Min X, Y, Z:** This is the minimum range regarding the size of your bounding box in units based on your reference units.
 * **Max X, Y, Z:** This is the maximum range regarding the size of your bounding box in units based on your reference units.
-* **Pos X, Y, Z:** This is the position of the bounding box in the 3D viewports space. This is for visualization purposes only and the field will not be exported with an offset. 
-* **Pitch, Yaw, Roll:** This is the orientation of the bounding box. This is for visualization purposes only and the field will not be exported with a custom orientation.
+* **Pos X, Y, Z:** This is the position of the bounding box in the 3D viewports space. _**This is for visualization purposes only and the field will not be exported with an offset. **_
+* **Pitch, Yaw, Roll:** This is the orientation of the bounding box. _**This is for visualization purposes only and the field will not be exported with a custom orientation.**_
 
 
 ## Vector Settings
@@ -57,6 +57,24 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 ![](https://thumbs.gfycat.com/ShallowFastImperatorangel-size_restricted.gif)
 ![](https://thumbs.gfycat.com/FamiliarDenseAquaticleech-size_restricted.gif)
+
+* **Estimated File Size:** This is the estimated file size of your vector field upon exporting it.
+
+***
+
+**Color and Size:** This holds settings that decide how the vector field arrows are displayed in the 3D Viewport. _**(These settings are for visualization only and are not exported.)**_
+
+* **Color Mode:** Color mode decides how your vectors are colored. Position colors vector fields based on a global 3d texture. Constant allows you to choose the color of all vectors by changing the Constant Color Option below.
+
+* **Constant Color**: Allows you to change the color of all vectors in the vector field.
+* **Select Blend Inner Color:** Allows you to change the color of vectors selected with the [Select](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#select) node. 
+* **Select Blend Outer Color:** Allows you to change the color of vectors NOT selected with the select node (outside of the selection shape).
+* **Vector Relative Size:** Allows you to change the size of the vectors relative to their actual size/length. Think of this as an exponent. 
+
+***
+
+**Tiling Mode:** 
+Chooses 
 
 
 ## Particle Settings

@@ -38,7 +38,25 @@ The Settings tab houses most settings in the software from Particle Visualizatio
 
 ## Vector Settings
 
+![](https://i.imgur.com/88AMEaQ.png)
+
+***
+
 **Number:** Houses settings that allow you to control the density and file size of your vector field.
+
+![](https://i.imgur.com/C633Stb.png)
+
+* **Max File Size (Make it so):** This gives you a target size to force your vector field to adhere to by clicking the button that says "Make it so". Enter your desired file size and click the button, once you do this the vector field will then change densities to be as close to that file size as possible.
+
+_1000 kB Target file size and the changes it makes to the vector field after clicking "Make it so":_
+
+![](https://thumbs.gfycat.com/ThunderousJadedBluebottle-size_restricted.gif)
+
+* **Constant Density:** This checkbox enables or disables the ability for the vector field to hold a constant density based on a multiple of your choice. Unchecking the box will make the Vector Density Input Box Disappear.
+* **Vector Density:** This input box changes the density of the vector field evenly. 
+
+![](https://thumbs.gfycat.com/ShallowFastImperatorangel-size_restricted.gif)
+![](https://thumbs.gfycat.com/FamiliarDenseAquaticleech-size_restricted.gif)
 
 
 ## Particle Settings

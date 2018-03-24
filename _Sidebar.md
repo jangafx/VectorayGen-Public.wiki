@@ -8,7 +8,7 @@
      
 ### User Interface
 * [Node Graph](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Node-Graph)
-* Node Info Tab
+* [Node Info Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Info-Tab)
 * [Settings Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab)
 * [View Tab/3D Viewport](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-View-Tab-(3D-Viewport))
 * Menu Bar

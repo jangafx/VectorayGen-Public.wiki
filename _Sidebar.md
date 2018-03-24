@@ -3,7 +3,7 @@
 * [What Is A Vector Field?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F)
 * [System Requirements](https://github.com/jangafx/VectorayGen-Public/wiki/System-Requirements)
 * [Installing VectorayGen](https://github.com/jangafx/VectorayGen-Public/wiki/Installing-VectorayGen)
-* [Purchasing A License](https://github.com/jangafx/VectorayGen-Public/wiki/Purchasing-A-License)
+* [Purchasing A License](https://github.com/jangafx/VectorayGen-Public/wiki/Choosing-and-Purchasing-A-License)
 * [Join Our Community](https://github.com/jangafx/VectorayGen-Public/wiki/Join-Our-Community)
      
 ### User Interface

@@ -73,8 +73,10 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 ***
 
-**Tiling Mode:** 
-Chooses 
+**Tiling Mode:** Allows you to choose how the vector field is tiled in 3D space for each axis. These options affect how particles are simulated outside of the vector fields bounding box. _**(These settings are for visualization only and are not exported.)**_
+
+* **Tile X, Y, Z:** 
+
 
 
 ## Particle Settings

@@ -1,4 +1,4 @@
-Getting Started
+### Getting Started
 * [What Is VectorayGen?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-VectorayGen%3F)
 * [What Is A Vector Field?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F)
 * [System Requirements](https://github.com/jangafx/VectorayGen-Public/wiki/System-Requirements)
@@ -6,7 +6,7 @@ Getting Started
 * [Purchasing A License](https://github.com/jangafx/VectorayGen-Public/wiki/Purchasing-A-License)
 * [Join Our Community](https://github.com/jangafx/VectorayGen-Public/wiki/Join-Our-Community)
      
-User Interface
+### User Interface
 * [Node Graph](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Node-Graph)
 * Node Info Tab
 * [Settings Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab)
@@ -14,15 +14,19 @@ User Interface
 * Menu Bar
 * [Controls Cheatsheet](https://github.com/jangafx/VectorayGen-Public/wiki/VectorayGen-Controls-CheatSheet)
 
-[Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types)
+### [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types)
 * [Generators](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#generator-nodes)
 * [Transformations](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#transformation-nodes)
 * [Compositions](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#composition-nodes)
 
-Tutorials
+### Tutorials
 * Exporting vector fields to Unreal Engine 4
 * Exporting vector fields to Unity (Plugin Required)
 * VectorayGen Mastery Playlist
+
+### Issues & Troubleshooting
+* Known Issues
+* Troubleshooting
 
 
 

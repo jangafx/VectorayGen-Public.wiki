@@ -4,7 +4,7 @@ Getting Started
 * [System Requirements](https://github.com/jangafx/VectorayGen-Public/wiki/System-Requirements)
 * [Installing VectorayGen](https://github.com/jangafx/VectorayGen-Public/wiki/Installing-VectorayGen)
 * [Purchasing A License](https://github.com/jangafx/VectorayGen-Public/wiki/Purchasing-A-License)
-* Join Our Community
+* [Join Our Community](https://github.com/jangafx/VectorayGen-Public/wiki/Join-Our-Community)
      
 User Interface
 * [Node Graph](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Node-Graph)

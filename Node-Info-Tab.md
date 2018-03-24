@@ -13,7 +13,7 @@ To understand what each setting does, you should take a look at all of our [Node
 | Action | Command | Image |
 | ---------------------- | :---: | :---: 
 | Sliding Values | **Each input box in VectorayGen is a 'Drag Slider' meaning if you hover over it with your mouse, Left-Click and drag left to right, the values will change.** | PLACEHOLDER |
-| Overriding Values | **By default all input boxes have minimum and maximum values, however, you can override any of these values by _CTRL + Left-Click_ in the box or by _Double Left-Clicking_ it.** | PLACEHOLDER |
+| Overriding Values | **By default all input boxes have minimum and maximum values, however, you can override any of these values by _CTRL + Left-Click_ in the box or by _Double Left-Clicking_ it and then enter your desired numeric value.** | PLACEHOLDER |
 | Drop Down Menus | **Some nodes may have a drop-down box with various options. Left-Click the drop-down box to see other options and Left-Click again to select your desired option.** | PLACEHOLDER |
 | Checkboxes | **Most nodes will have checkboxes within their node info. These checkboxes enable or disable various settings. To Enable or Disable a Checkbox, Left-Click it. A Check inside the box means that it is enabled and an empty box means it is disabled.** | PLACEHOLDER |
 | Lock Values | **As the above checkboxes option says, there are often checkboxes inside of a nodes info. The Lock checkbox allows you to keep all values equal as you enter your own custom values to save you a little bit of time while creating your vector fields. Disabling this option will let you edit values independent of one another.** | PLACEHOLDER |

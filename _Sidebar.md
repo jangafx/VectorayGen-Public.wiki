@@ -12,7 +12,7 @@
 * [Settings Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab)
 * [View Tab/3D Viewport](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-View-Tab-(3D-Viewport))
 * Menu Bar
-* [Controls Cheatsheet](https://github.com/jangafx/VectorayGen-Public/wiki/VectorayGen-Controls-CheatSheet)
+
 
 ### [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types)
 * [Generators](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#generator-nodes)

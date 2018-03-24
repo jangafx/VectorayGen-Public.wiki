@@ -2,7 +2,7 @@ Getting Started
 * [What Is VectorayGen?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-VectorayGen%3F)
 * [What Is A Vector Field?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F)
 * [System Requirements](https://github.com/jangafx/VectorayGen-Public/wiki/System-Requirements)
-* Installing VectorayGen
+* [Installing VectorayGen](https://github.com/jangafx/VectorayGen-Public/wiki/Installing-VectorayGen)
 * Purchasing A License
 * Join Our Community
      

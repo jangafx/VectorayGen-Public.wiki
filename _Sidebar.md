@@ -1,5 +1,5 @@
 Getting Started
-* What is VectorayGen?
+* [What Is VectorayGen?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-VectorayGen%3F)
 * [What Is A Vector Field?](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F)
 * System Requirements
 * Installing VectorayGen

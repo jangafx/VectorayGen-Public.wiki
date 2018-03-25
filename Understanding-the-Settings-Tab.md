@@ -64,16 +64,26 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 **Color and Size:** This holds settings that decide how the vector field arrows are displayed in the 3D Viewport. _**(These settings are for visualization only and are not exported.)**_
 
-* **Color Mode:** Color mode decides how your vectors are colored. Position colors vector fields based on a global 3d texture. Constant allows you to choose the color of all vectors by changing the Constant Color Option below.
+![](https://i.imgur.com/hs7q2rY.png)
+
+* **Color Mode: (Dropdown)** Determines how your vectors are colored. **_Position_** colors vector fields based on a global color gradient. _**Constant**_ allows you to choose the color of all vectors by changing the _Constant Color_ Option below.
+
+![](https://thumbs.gfycat.com/BrightBlondArabianwildcat-size_restricted.gif)
 
 * **Constant Color**: Allows you to change the color of all vectors in the vector field.
 * **Select Blend Inner Color:** Allows you to change the color of vectors selected with the [Select](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types#select) node. 
 * **Select Blend Outer Color:** Allows you to change the color of vectors NOT selected with the select node (outside of the selection shape).
+
+_You can see here that the outside blend color is set to blue and the inside is actually red (though the indicator makes it seem pink)._
+![](https://i.imgur.com/7nqeew9.png)
+
 * **Vector Relative Size:** Allows you to change the size of the vectors relative to their actual size/length. Think of this as an exponent. 
 
 ***
 
 **Tiling Mode:** Allows you to choose how the vector field is tiled in 3D space for each axis. These options affect how particles are simulated outside of the vector fields bounding box. _**(These settings are for visualization only and are not exported.)**_
+
+![](https://i.imgur.com/CHRMDN0.png)
 
 * **Tile X, Y, Z: (Dropdowns)** _**Clamp**_ clamps the vectors on the edge of the bounding box into infinity. _**Mirrored Repeat**_ mirrors the vector field forever in the directions of your choice. **_Repeat_** simply repeats the vector field throughout all of space. Unreal Engine 4 is able to simulate repeat for instance.
 

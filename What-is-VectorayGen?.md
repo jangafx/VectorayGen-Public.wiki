@@ -6,4 +6,4 @@ The video below goes into more detail and shows what vector fields can do!
 
 [![Youtube Video](https://i.imgur.com/gSk5XSh.png)](https://www.youtube.com/watch?v=si7JWK836h4)
 
-Click here to find out more about vector fields and their uses!
+[Click Here](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F) to find out more about vector fields and their uses!

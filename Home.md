@@ -1,4 +1,4 @@
-![](https://i.imgur.com/VnglQAj.png)
+![](https://i.imgur.com/dBdUxlU.pngg)
 
 Welcome to the VectorayGen Wiki!
 

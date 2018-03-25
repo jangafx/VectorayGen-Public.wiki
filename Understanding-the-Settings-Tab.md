@@ -75,7 +75,7 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 
 **Tiling Mode:** Allows you to choose how the vector field is tiled in 3D space for each axis. These options affect how particles are simulated outside of the vector fields bounding box. _**(These settings are for visualization only and are not exported.)**_
 
-* **Tile X, Y, Z:** Clamp clamps the vectors on the edge of the bounding box into infinity. Mirrored Repeat mirrors the vector field forever in the directions of your choice. Repeat simply repeats the vector field throughout all of space. Unreal Engine 4 is able to simulate repeat for instance.
+* **Tile X, Y, Z: (Dropdowns)** _**Clamp**_ clamps the vectors on the edge of the bounding box into infinity. _**Mirrored Repeat**_ mirrors the vector field forever in the directions of your choice. **_Repeat_** simply repeats the vector field throughout all of space. Unreal Engine 4 is able to simulate repeat for instance.
 
 ## Particle Settings
 _**(These settings are for visualization only and are not exported.)**_
@@ -83,9 +83,9 @@ _**(These settings are for visualization only and are not exported.)**_
 **Color and Size:** Allows you to change the colors and size of the particles.
 
 * **Color Mode:** **Constant** sets a constant color. **Lifetime** sets a start color and end color, then lerps between the two. **Position** colors the particles according to their position in space.
-* **Constant Color:** If color mode is set to constant, it uses this color.
-* **Lifetime Start Color:** If color mode is set to lifetime, this is the color it uses at the beginning of a particles life.
-* **Lifetime End Color:** If color mode is set to lifetime, this is the color it uses at the end of a particles life.
+* **Constant Color:** If color mode is set to _Constant_, it uses this color.
+* **Lifetime Start Color:** If color mode is set to _Lifetime_, this is the color it uses at the beginning of a particles life.
+* **Lifetime End Color:** If color mode is set to _Lifetime_, this is the color it uses at the end of a particles life.
 * **Shading Offset:** Determines how bright a particle is. Think of higher values being more emissive. 
 * **Radius:** Determines the radius of the particle. These values are by default very small to prevent massive amounts of overdraw.
 
@@ -93,8 +93,8 @@ _**(These settings are for visualization only and are not exported.)**_
 
 **Fade and Lifetime:** Allows you to change the way particles fade out and control their lifetimes. 
 
-* **Fade Mode:** **Pop** makes particles pop in and out of existence instantly with no radius change. **Fade** fades particles in at the start of their life and fades particles out at the start of their life. **Lifetime** makes particles pop into existence instantly and lerp to a radius of zero to the end of the life of the particle. 
-* **Spawn Fade Time:** If the **Fade Mode** is set to **Fade**, this controls the amount of time it takes to fade the particle in and out.
+* **Fade Mode: (Dropdown)** **_Pop_** makes particles pop in and out of existence instantly with no radius change. **_Fade_** fades particles in at the start of their life and fades particles out at the start of their life. **_Lifetime_** makes particles pop into existence instantly and lerp to a radius of zero to the end of the life of the particle. 
+* **Spawn Fade Time:** If the _Fade Mode_ is set to _Fade_, this controls the amount of time it takes to fade the particle in and out.
 * **Minimum Lifetime:** Controls the minimum amount of time a particle will live.
 * **Maximum Lifetime:** Controls the maximum amount of time a particle will life.
 
@@ -106,23 +106,23 @@ _**(These settings are for visualization only and are not exported.)**_
 
 ***
 
-**Spawn Type:** Allows you to change the shape and size of the **Spawn Shape** for the particles. 
+**Spawn Type:** Allows you to change the shape and size of the _Spawn Shape_ for the particles. 
 
-* **Spawn Shape:** Defines the shape of the spawning location for all particles. **Cube, Cylinder, and Sphere** are the current shapes implemented.
-* **Spawn on Surface: (Checkbox)** Determines if the particles spawn only on the surface of the **Spawn Shape**.
+* **Spawn Shape: (Dropdown)** Defines the shape of the spawning location for all particles. **_Cube, Cylinder, and Sphere_** are the current shapes implemented.
+* **Spawn on Surface: (Checkbox)** Determines if the particles spawn only on the surface of the _Spawn Shape_.
 * **Spawn Stick to Bounding Box: (Checkbox)** Determines if the spawning location will move with the bounding box if the bounding box position is changed.
-* **Min X, Y, Z**: Determines the **Spawn Shapes** minimum size in each axis.
-* **Max X, Y, Z**: Determines the **Spawn Shapes** maximum size in each axis.
-* **Rotate X, Y, Z:** Allows you to rotate the **Spawn Shape** in the viewport. 
+* **Min X, Y, Z**: Determines the _Spawn Shapes_ minimum size in each axis.
+* **Max X, Y, Z**: Determines the _Spawn Shapes_ maximum size in each axis.
+* **Rotate X, Y, Z:** Allows you to rotate the _Spawn Shape_ in the viewport. 
 
 ***
 
 **Spawn Method:** Allows you to control how fast the particles are spawning and in what way.
 
-* **Spawn Method: (Dropdown)** **Constant Rate** sets particles to  be spawned at a constant rate each second based on the **Spawn Rate**. **Single Burst** sets particles to burst in all at one time based on the **Burst Size**. **Repeating Bursts** sets particles to burst in all at one time in a repeating fashion based on the **Burst Size** and the time between bursts is set by **Burst Repeat Time**.
-* **Spawn Rate:** Determines how many particles spawn each second if **Spawn Method** is set to **Constant Rate**.
-* **Burst Size:** Determines how many particles spawn per burst if **Spawn Method** is set to **Single Burst or Repeating Burst**.
-* **Burst Repeat Time:** Determins how many seconds pass between each burst when **Spawn Method** is set to **Repeating Burst**.
+* **Spawn Method: (Dropdown)** **Constant Rate** sets particles to be spawned at a constant rate each second based on the _Spawn Rate_. **Single Burst** sets particles to burst in all at one time based on the _Burst Size_. **Repeating Bursts** sets particles to burst in all at one time in a repeating fashion based on the _Burst Size_ and the time between bursts is set by _Burst Repeat Time_.
+* **Spawn Rate:** Determines how many particles spawn each second if _Spawn Method_ is set to _Constant Rate_.
+* **Burst Size:** Determines how many particles spawn per burst if _Spawn Method_ is set to _Single Burst or Repeating Burst_.
+* **Burst Repeat Time:** Determines how many seconds pass between each burst when _Spawn Method_ is set to _Repeating Burst_.
 ## Misc Settings
 ## Keybindings
 

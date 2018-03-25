@@ -80,9 +80,13 @@ _1000 kB Target file size and the changes it makes to the vector field after cli
 ## Particle Settings
 _**(These settings are for visualization only and are not exported.)**_
 
+![](https://i.imgur.com/JtUv5jD.png)
+
 **Color and Size:** Allows you to change the colors and size of the particles.
 
-* **Color Mode:** **Constant** sets a constant color. **Lifetime** sets a start color and end color, then lerps between the two. **Position** colors the particles according to their position in space.
+![](https://i.imgur.com/RvZ8STk.png)
+
+* **Color Mode: (Dropdown)** _**Constant*_* sets a constant color. _**Lifetime**_ sets a start color and end color, then lerps between the two. _**Position**_ colors the particles according to their position in space.
 * **Constant Color:** If color mode is set to _Constant_, it uses this color.
 * **Lifetime Start Color:** If color mode is set to _Lifetime_, this is the color it uses at the beginning of a particles life.
 * **Lifetime End Color:** If color mode is set to _Lifetime_, this is the color it uses at the end of a particles life.
@@ -93,6 +97,8 @@ _**(These settings are for visualization only and are not exported.)**_
 
 **Fade and Lifetime:** Allows you to change the way particles fade out and control their lifetimes. 
 
+![](https://i.imgur.com/GBsiHTy.png)
+
 * **Fade Mode: (Dropdown)** **_Pop_** makes particles pop in and out of existence instantly with no radius change. **_Fade_** fades particles in at the start of their life and fades particles out at the start of their life. **_Lifetime_** makes particles pop into existence instantly and lerp to a radius of zero to the end of the life of the particle. 
 * **Spawn Fade Time:** If the _Fade Mode_ is set to _Fade_, this controls the amount of time it takes to fade the particle in and out.
 * **Minimum Lifetime:** Controls the minimum amount of time a particle will live.
@@ -102,11 +108,15 @@ _**(These settings are for visualization only and are not exported.)**_
 
 **Simulation:** Allows you to control how fast the simulation runs.
 
+![](https://i.imgur.com/nWnpT9x.png)
+
 * **Timestep:** This allows you to control how fast the simulation is running. 0.0167s by default is equal to 1 second. We should probably make this setting equal 1 by default so it's easier to understand...... **TOFIX**.
 
 ***
 
 **Spawn Type:** Allows you to change the shape and size of the _Spawn Shape_ for the particles. 
+
+![](https://i.imgur.com/lMq0LI8.png)
 
 * **Spawn Shape: (Dropdown)** Defines the shape of the spawning location for all particles. **_Cube, Cylinder, and Sphere_** are the current shapes implemented.
 * **Spawn on Surface: (Checkbox)** Determines if the particles spawn only on the surface of the _Spawn Shape_.
@@ -118,6 +128,8 @@ _**(These settings are for visualization only and are not exported.)**_
 ***
 
 **Spawn Method:** Allows you to control how fast the particles are spawning and in what way.
+
+![](https://i.imgur.com/4IZwcnY.png)
 
 * **Spawn Method: (Dropdown)** **Constant Rate** sets particles to be spawned at a constant rate each second based on the _Spawn Rate_. **Single Burst** sets particles to burst in all at one time based on the _Burst Size_. **Repeating Bursts** sets particles to burst in all at one time in a repeating fashion based on the _Burst Size_ and the time between bursts is set by _Burst Repeat Time_.
 * **Spawn Rate:** Determines how many particles spawn each second if _Spawn Method_ is set to _Constant Rate_.

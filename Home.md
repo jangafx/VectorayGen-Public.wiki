@@ -1,3 +1,5 @@
+![](https://i.imgur.com/VnglQAj.png)
+
 Welcome to the VectorayGen Wiki!
 
 If you take a look at the sidebar, you'll see all of our current documentation. 

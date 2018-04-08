@@ -1,7 +1,7 @@
 ## File Menu
 
-## View
+## View Menu
 
-## Preferences
+## Preferences Menu
 
-## Help
+## Help Menu

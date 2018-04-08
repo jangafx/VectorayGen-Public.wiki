@@ -9,7 +9,7 @@
 ### User Interface
 * [Node Graph](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Node-Graph)
 * [Node Info Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Info-Tab)
-* [Settings Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab)
+* [Settings Tab](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-Each-Settings-Tab)
     * [Bounding Box Settings](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab#bounding-box-settings)
     * [Vector Settings](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab#vector-settings)
     * [Particle Settings](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-Settings-Tab#particle-settings)

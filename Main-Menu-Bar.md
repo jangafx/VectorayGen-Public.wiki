@@ -11,7 +11,7 @@ Opens a project file.
 ### Open Recent
 Shows the 10 most recent projects that have been worked on.
 
-There is also a *Restore Previous Project* option which loads the last project saved, or unsaved that you have worked on. If you crash, this may restore your lost work. **As soon as you click New Project or Open Project, this restore file will immediately be overwritten!**
+There is also a ***Restore Previous Project*** option which loads the last project saved, or unsaved that you have worked on. If you crash, this may restore your lost work. **As soon as you click New Project or Open Project, this restore file will immediately be overwritten!**
 
 ### Save Project
 Allows you to save your current project.

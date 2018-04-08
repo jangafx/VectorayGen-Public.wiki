@@ -1,5 +1,7 @@
 The Settings tab houses most settings in the software from Particle Visualization to Bounding Box Sizes and Vector Field Densities. 
 
+If you are looking for controls or shortcuts to edit values in these tabs [follow this link.](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Info-Tab#useful-controls)
+
 ## Bounding Box Settings
 ![](https://i.imgur.com/GPZalUE.png)
 

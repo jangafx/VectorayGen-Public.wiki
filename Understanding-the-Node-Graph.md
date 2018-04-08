@@ -5,6 +5,7 @@ For instance, if you wanted to make a vector field that pulls particles towards 
 
 ![Point Attraction Settings](https://i.imgur.com/xAG5bF9.png)
 
+**The result of the above settings: Point Attraction**
 ![Point Attraction.](https://thumbs.gfycat.com/CourteousUntidyGazelle-size_restricted.gif)
 
 ## Using The Node Graph 

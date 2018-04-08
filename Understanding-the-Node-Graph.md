@@ -10,9 +10,9 @@ For instance, if you wanted to make a vector field that pulls particles towards 
 ![Point Attraction.](https://thumbs.gfycat.com/CourteousUntidyGazelle-size_restricted.gif)
 
 ## Using The Node Graph 
-All commands below are performed in the Node Graph Window. For instance, to show the Node Menu you need to Right-Click inside of the Node Graph Window for it to appear.
+All commands below are performed in the Node Graph Window. For instance, to show the Node Menu you need to **Right-Click** inside of the Node Graph Window for it to appear.
 
-An example vector field graph in the Node Graph Window.
+Here is an example vector field graph in the Node Graph Window.
 
 ![Node Graph Image](https://i.imgur.com/9ZGjdXv.png)
 

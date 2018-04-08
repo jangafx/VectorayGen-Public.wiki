@@ -14,7 +14,11 @@
     * [Vector Settings](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-Each-Settings-Tab#vector-settings)
     * [Particle Settings](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-Each-Settings-Tab#particle-settings)
 * [View Tab/3D Viewport](https://github.com/jangafx/VectorayGen-Public/wiki/Understanding-The-View-Tab-(3D-Viewport))
-* Menu Bar
+* [Menu Bar](https://github.com/jangafx/VectorayGen-Public/wiki/Main-Menu-Bar)
+    * [File](https://github.com/jangafx/VectorayGen-Public/wiki/Main-Menu-Bar#file-menu)
+    * [View](https://github.com/jangafx/VectorayGen-Public/wiki/Main-Menu-Bar#view-menu)
+    * [Preferences](https://github.com/jangafx/VectorayGen-Public/wiki/Main-Menu-Bar#preferences-menu)
+    * [Help](https://github.com/jangafx/VectorayGen-Public/wiki/Main-Menu-Bar#help-menu)
 
 
 ### [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types)

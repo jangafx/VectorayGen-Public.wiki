@@ -1,7 +1,7 @@
 # Node Graph
 The Node Graph is an editor which allows you to use [Nodes](https://github.com/jangafx/VectorayGen-Public/wiki/Node-Types) that are linked together to create [Vector Fields](https://github.com/jangafx/VectorayGen-Public/wiki/What-is-a-Vector-Field%3F).
 
-For instance, if you wanted to make a vector field that pulls particles towards a point, you could use a fade node with its fade type set to be a point. You then change its strength to be Min: -1 and Max: -.5 to orient all of the vectors towards this point. We call this Point Attraction. 
+For instance, if you wanted to make a vector field that pulls particles towards a point, you could use a fade node with its fade type set to be a point. You then change its strength to be Min: -1 and Max: -.5 to orient all of the vectors towards this point. This could be considered 'Point Attraction' due to the particles being pulled towards a singular point in space. 
 
 ![Point Attraction Settings](https://i.imgur.com/xAG5bF9.png)
 

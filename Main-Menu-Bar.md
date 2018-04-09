@@ -29,6 +29,54 @@ If you are using the trial version of the software, you will see a number which 
 
 ## View Menu
 
-## Preferences Menu
+https://i.imgur.com/oIb8B3P.png
+
+**Show Node Graph:** If checked, it shows the Node Graph Tab. If unchecked it hides the Node Graph Tab.
+
+**Show Node Info:** Shows or hides the Node Info Tab.
+
+**Show Settings:** Shows or hides all settings tabs.
+
+**Show View:** Shows or hides the 3D Viewport.
+
+## Preferences Menu > Show Preferences
+
+![Preferences](https://i.imgur.com/quwZs62.png)
+
+### Misc Settings: A collection of settings that control miscellaneous things such as export settings, visuals, and slicing.
+
+**Export:** 
+
+![](https://i.imgur.com/7EqpKlY.png)
+
+* Reference Unit: This changes the exported bounding box size. We highly recommend that you keep 256 (units) selected. In the vector fields exported file the bounding box size may be -1 -1 -1 | 1 1 1 in size which would be extremely small in UE4. Use the smaller options if your engine reads vector fields in meters.
+
+![](https://i.imgur.com/5xtxtXF.png)
+
+* Target Coordinate System: This changes the coordinate system that the vector field uses when exported. 
+
+![](https://i.imgur.com/6kOGaSZ.png)
+
+**Visuals:**
+
+**Node Graph:**
+
+**GUI:**
+
+**Slicing:**
+
+**Draw Toggles:**
+
+**Default Folders:**
+
+**Reset Misc Settings**.
+
+
+
+
+### Key Bindings:
+**Rebindable Keybindings:** Keybindings that you can rebind by Left-Clicking on the orange box and pressing any combination of keys you want.
+
+**Non-Rebindable Keybindings:** Keybindings that you cannot edit.
 
 ## Help Menu

@@ -153,11 +153,3 @@ _**(These settings are for visualization only and are not exported.)**_
 * **Spawn Rate:** Determines how many particles spawn each second if _Spawn Method_ is set to _Constant Rate_.
 * **Burst Size:** Determines how many particles spawn per burst if _Spawn Method_ is set to _Single Burst or Repeating Burst_.
 * **Burst Repeat Time:** Determines how many seconds pass between each burst when _Spawn Method_ is set to _Repeating Burst_.
-## Misc Settings
-## Keybindings
-
-**Rebindable Keybindings:** Keybindings that you can rebind by Left-Clicking on the orange box and pressing any combination of keys you want.
-
-**Non-Rebindable Keybindings:** Keybindings that you cannot edit.
-
-![](https://i.imgur.com/UaGM6tm.png)

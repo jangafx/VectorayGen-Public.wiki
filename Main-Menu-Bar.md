@@ -15,6 +15,8 @@ There is also a ***Restore Previous Project*** option which loads the last proje
 
 **Save Project:** Allows you to save your current project.
 
+![](https://i.imgur.com/GtYgyqE.png)
+
 **Save Project As:** Allows you to save a separate copy of your current project under another name.
 
 **Export Vector Field:** A node inside of the node graph must be previewed, by *Double-Clicking* it, for you to have the ability to export the vector field shown in the 3D Viewport. The file will be saved with a .fga extension which seamlessly imports into Unreal Engine 4. If you are using our unity plugin, you need to save the vector field with a .txt extension.

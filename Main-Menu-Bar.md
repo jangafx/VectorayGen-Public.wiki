@@ -22,6 +22,8 @@ There is also a ***Restore Previous Project*** option which loads the last proje
 **Export Vector Field:** A node inside of the node graph must be previewed, by *Double-Clicking* it, for you to have the ability to export the vector field shown in the 3D Viewport. The file will be saved with a .fga extension which seamlessly imports into Unreal Engine 4. If you are using our unity plugin, you need to save the vector field with a .txt extension.
 
 If you are using the trial version of the software, you will see a number which shows how many exports you have left. The default starting number is 10.
+
+![](https://i.imgur.com/pnvgGBq.png)
  
 **Exit Program:** This closes the software.
 
